@@ -17,154 +17,177 @@
 
         private void InitializeComponent()
         {
-            this.lblWelcome = new System.Windows.Forms.Label();
-            this.btnLogout = new System.Windows.Forms.Button();
-            this.pnlOpen = new System.Windows.Forms.Panel();
-            this.lblOpenTitle = new System.Windows.Forms.Label();
-            this.lstOpen = new System.Windows.Forms.ListBox();
-            this.lblDetails = new System.Windows.Forms.Label();
-            this.btnAccept = new System.Windows.Forms.Button();
-            this.pnlTasks = new System.Windows.Forms.Panel();
-            this.lblTasksTitle = new System.Windows.Forms.Label();
-            this.lstMyTasks = new System.Windows.Forms.ListBox();
-            this.pnlOpen.SuspendLayout();
-            this.pnlTasks.SuspendLayout();
-            this.SuspendLayout();
-            //
+            lblWelcome = new Label();
+            btnLogout = new Button();
+            pnlOpen = new Panel();
+            lblOpenTitle = new Label();
+            lstOpen = new ListBox();
+            lblDetails = new Label();
+            btnAccept = new Button();
+            pnlTasks = new Panel();
+            btnComplete = new Button();
+            lblTasksTitle = new Label();
+            lstMyTasks = new ListBox();
+            pnlOpen.SuspendLayout();
+            pnlTasks.SuspendLayout();
+            SuspendLayout();
+            // 
             // lblWelcome
-            //
-            this.lblWelcome.AutoSize = true;
-            this.lblWelcome.Font = new System.Drawing.Font("Segoe UI", 16F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point);
-            this.lblWelcome.ForeColor = System.Drawing.Color.FromArgb(31, 41, 55);
-            this.lblWelcome.Location = new System.Drawing.Point(28, 22);
-            this.lblWelcome.Name = "lblWelcome";
-            this.lblWelcome.Text = "Welcome";
-            //
+            // 
+            lblWelcome.AutoSize = true;
+            lblWelcome.Font = new Font("Segoe UI", 16F, FontStyle.Bold);
+            lblWelcome.ForeColor = Color.FromArgb(31, 41, 55);
+            lblWelcome.Location = new Point(28, 22);
+            lblWelcome.Name = "lblWelcome";
+            lblWelcome.Size = new Size(108, 30);
+            lblWelcome.TabIndex = 0;
+            lblWelcome.Text = "Welcome";
+            // 
             // btnLogout
-            //
-            this.btnLogout.BackColor = System.Drawing.Color.White;
-            this.btnLogout.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnLogout.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(229, 231, 235);
-            this.btnLogout.FlatAppearance.BorderSize = 1;
-            this.btnLogout.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnLogout.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
-            this.btnLogout.ForeColor = System.Drawing.Color.FromArgb(31, 41, 55);
-            this.btnLogout.Location = new System.Drawing.Point(770, 24);
-            this.btnLogout.Name = "btnLogout";
-            this.btnLogout.Size = new System.Drawing.Size(100, 34);
-            this.btnLogout.TabIndex = 0;
-            this.btnLogout.Text = "Log out";
-            this.btnLogout.UseVisualStyleBackColor = false;
-            //
+            // 
+            btnLogout.BackColor = Color.White;
+            btnLogout.Cursor = Cursors.Hand;
+            btnLogout.FlatAppearance.BorderColor = Color.FromArgb(229, 231, 235);
+            btnLogout.FlatStyle = FlatStyle.Flat;
+            btnLogout.Font = new Font("Segoe UI", 9.5F);
+            btnLogout.ForeColor = Color.FromArgb(31, 41, 55);
+            btnLogout.Location = new Point(770, 24);
+            btnLogout.Name = "btnLogout";
+            btnLogout.Size = new Size(100, 34);
+            btnLogout.TabIndex = 0;
+            btnLogout.Text = "Log out";
+            btnLogout.UseVisualStyleBackColor = false;
+            // 
             // pnlOpen
-            //
-            this.pnlOpen.BackColor = System.Drawing.Color.White;
-            this.pnlOpen.Controls.Add(this.lblOpenTitle);
-            this.pnlOpen.Controls.Add(this.lstOpen);
-            this.pnlOpen.Controls.Add(this.lblDetails);
-            this.pnlOpen.Controls.Add(this.btnAccept);
-            this.pnlOpen.Location = new System.Drawing.Point(30, 80);
-            this.pnlOpen.Name = "pnlOpen";
-            this.pnlOpen.Size = new System.Drawing.Size(440, 440);
-            //
+            // 
+            pnlOpen.BackColor = Color.White;
+            pnlOpen.Controls.Add(lblOpenTitle);
+            pnlOpen.Controls.Add(lstOpen);
+            pnlOpen.Controls.Add(lblDetails);
+            pnlOpen.Controls.Add(btnAccept);
+            pnlOpen.Location = new Point(30, 80);
+            pnlOpen.Name = "pnlOpen";
+            pnlOpen.Size = new Size(440, 440);
+            pnlOpen.TabIndex = 1;
+            // 
             // lblOpenTitle
-            //
-            this.lblOpenTitle.AutoSize = true;
-            this.lblOpenTitle.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point);
-            this.lblOpenTitle.ForeColor = System.Drawing.Color.FromArgb(31, 41, 55);
-            this.lblOpenTitle.Location = new System.Drawing.Point(24, 22);
-            this.lblOpenTitle.Name = "lblOpenTitle";
-            this.lblOpenTitle.Text = "Open requests";
-            //
+            // 
+            lblOpenTitle.AutoSize = true;
+            lblOpenTitle.Font = new Font("Segoe UI", 12F, FontStyle.Bold);
+            lblOpenTitle.ForeColor = Color.FromArgb(31, 41, 55);
+            lblOpenTitle.Location = new Point(24, 22);
+            lblOpenTitle.Name = "lblOpenTitle";
+            lblOpenTitle.Size = new Size(119, 21);
+            lblOpenTitle.TabIndex = 0;
+            lblOpenTitle.Text = "Open requests";
+            // 
             // lstOpen
-            //
-            this.lstOpen.BackColor = System.Drawing.Color.FromArgb(249, 250, 251);
-            this.lstOpen.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.lstOpen.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
-            this.lstOpen.ForeColor = System.Drawing.Color.FromArgb(31, 41, 55);
-            this.lstOpen.FormattingEnabled = true;
-            this.lstOpen.ItemHeight = 17;
-            this.lstOpen.Location = new System.Drawing.Point(24, 64);
-            this.lstOpen.Name = "lstOpen";
-            this.lstOpen.Size = new System.Drawing.Size(392, 221);
-            this.lstOpen.TabIndex = 1;
-            //
+            // 
+            lstOpen.BackColor = Color.FromArgb(249, 250, 251);
+            lstOpen.BorderStyle = BorderStyle.None;
+            lstOpen.Font = new Font("Segoe UI", 10F);
+            lstOpen.ForeColor = Color.FromArgb(31, 41, 55);
+            lstOpen.FormattingEnabled = true;
+            lstOpen.Location = new Point(24, 64);
+            lstOpen.Name = "lstOpen";
+            lstOpen.Size = new Size(392, 221);
+            lstOpen.TabIndex = 1;
+            // 
             // lblDetails
-            //
-            this.lblDetails.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
-            this.lblDetails.ForeColor = System.Drawing.Color.FromArgb(107, 114, 128);
-            this.lblDetails.Location = new System.Drawing.Point(24, 300);
-            this.lblDetails.Name = "lblDetails";
-            this.lblDetails.Size = new System.Drawing.Size(392, 60);
-            this.lblDetails.Text = "Select a request to see details.";
-            //
+            // 
+            lblDetails.Font = new Font("Segoe UI", 9.5F);
+            lblDetails.ForeColor = Color.FromArgb(107, 114, 128);
+            lblDetails.Location = new Point(24, 300);
+            lblDetails.Name = "lblDetails";
+            lblDetails.Size = new Size(392, 60);
+            lblDetails.TabIndex = 2;
+            lblDetails.Text = "Select a request to see details.";
+            // 
             // btnAccept
-            //
-            this.btnAccept.BackColor = System.Drawing.Color.FromArgb(214, 69, 65);
-            this.btnAccept.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnAccept.FlatAppearance.BorderSize = 0;
-            this.btnAccept.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnAccept.Font = new System.Drawing.Font("Segoe UI Semibold", 10.5F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point);
-            this.btnAccept.ForeColor = System.Drawing.Color.White;
-            this.btnAccept.Location = new System.Drawing.Point(24, 374);
-            this.btnAccept.Name = "btnAccept";
-            this.btnAccept.Size = new System.Drawing.Size(392, 42);
-            this.btnAccept.TabIndex = 2;
-            this.btnAccept.Text = "Accept task";
-            this.btnAccept.UseVisualStyleBackColor = false;
-            //
+            // 
+            btnAccept.BackColor = Color.FromArgb(214, 69, 65);
+            btnAccept.Cursor = Cursors.Hand;
+            btnAccept.FlatAppearance.BorderSize = 0;
+            btnAccept.FlatStyle = FlatStyle.Flat;
+            btnAccept.Font = new Font("Segoe UI Semibold", 10.5F, FontStyle.Bold);
+            btnAccept.ForeColor = Color.White;
+            btnAccept.Location = new Point(24, 374);
+            btnAccept.Name = "btnAccept";
+            btnAccept.Size = new Size(392, 42);
+            btnAccept.TabIndex = 2;
+            btnAccept.Text = "Accept task";
+            btnAccept.UseVisualStyleBackColor = false;
+            // 
             // pnlTasks
-            //
-            this.pnlTasks.BackColor = System.Drawing.Color.White;
-            this.pnlTasks.Controls.Add(this.lblTasksTitle);
-            this.pnlTasks.Controls.Add(this.lstMyTasks);
-            this.pnlTasks.Location = new System.Drawing.Point(490, 80);
-            this.pnlTasks.Name = "pnlTasks";
-            this.pnlTasks.Size = new System.Drawing.Size(380, 440);
-            //
+            // 
+            pnlTasks.BackColor = Color.White;
+            pnlTasks.Controls.Add(btnComplete);
+            pnlTasks.Controls.Add(lblTasksTitle);
+            pnlTasks.Controls.Add(lstMyTasks);
+            pnlTasks.Location = new Point(490, 80);
+            pnlTasks.Name = "pnlTasks";
+            pnlTasks.Size = new Size(380, 440);
+            pnlTasks.TabIndex = 2;
+            // 
+            // btnComplete
+            // 
+            btnComplete.BackColor = Color.FromArgb(214, 69, 65);
+            btnComplete.Cursor = Cursors.Hand;
+            btnComplete.FlatAppearance.BorderSize = 0;
+            btnComplete.FlatStyle = FlatStyle.Flat;
+            btnComplete.Font = new Font("Segoe UI Semibold", 10.5F, FontStyle.Bold);
+            btnComplete.ForeColor = Color.White;
+            btnComplete.Location = new Point(24, 374);
+            btnComplete.Name = "btnComplete";
+            btnComplete.Size = new Size(332, 42);
+            btnComplete.TabIndex = 3;
+            btnComplete.Text = "Task Completed";
+            btnComplete.UseVisualStyleBackColor = false;
+            // 
             // lblTasksTitle
-            //
-            this.lblTasksTitle.AutoSize = true;
-            this.lblTasksTitle.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point);
-            this.lblTasksTitle.ForeColor = System.Drawing.Color.FromArgb(31, 41, 55);
-            this.lblTasksTitle.Location = new System.Drawing.Point(24, 22);
-            this.lblTasksTitle.Name = "lblTasksTitle";
-            this.lblTasksTitle.Text = "My tasks";
-            //
+            // 
+            lblTasksTitle.AutoSize = true;
+            lblTasksTitle.Font = new Font("Segoe UI", 12F, FontStyle.Bold);
+            lblTasksTitle.ForeColor = Color.FromArgb(31, 41, 55);
+            lblTasksTitle.Location = new Point(24, 22);
+            lblTasksTitle.Name = "lblTasksTitle";
+            lblTasksTitle.Size = new Size(76, 21);
+            lblTasksTitle.TabIndex = 0;
+            lblTasksTitle.Text = "My tasks";
+            // 
             // lstMyTasks
-            //
-            this.lstMyTasks.BackColor = System.Drawing.Color.FromArgb(249, 250, 251);
-            this.lstMyTasks.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.lstMyTasks.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
-            this.lstMyTasks.ForeColor = System.Drawing.Color.FromArgb(31, 41, 55);
-            this.lstMyTasks.FormattingEnabled = true;
-            this.lstMyTasks.ItemHeight = 17;
-            this.lstMyTasks.Location = new System.Drawing.Point(24, 64);
-            this.lstMyTasks.Name = "lstMyTasks";
-            this.lstMyTasks.Size = new System.Drawing.Size(332, 340);
-            this.lstMyTasks.TabIndex = 3;
-            //
+            // 
+            lstMyTasks.BackColor = Color.FromArgb(249, 250, 251);
+            lstMyTasks.BorderStyle = BorderStyle.None;
+            lstMyTasks.Font = new Font("Segoe UI", 10F);
+            lstMyTasks.ForeColor = Color.FromArgb(31, 41, 55);
+            lstMyTasks.FormattingEnabled = true;
+            lstMyTasks.Location = new Point(24, 64);
+            lstMyTasks.Name = "lstMyTasks";
+            lstMyTasks.Size = new Size(332, 289);
+            lstMyTasks.TabIndex = 3;
+            // 
             // FrmVolunteer
-            //
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.None;
-            this.BackColor = System.Drawing.Color.FromArgb(245, 246, 248);
-            this.ClientSize = new System.Drawing.Size(900, 550);
-            this.Controls.Add(this.lblWelcome);
-            this.Controls.Add(this.btnLogout);
-            this.Controls.Add(this.pnlOpen);
-            this.Controls.Add(this.pnlTasks);
-            this.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
-            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
-            this.MaximizeBox = false;
-            this.Name = "FrmVolunteer";
-            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
-            this.Text = "SafeZone - Volunteer";
-            this.pnlOpen.ResumeLayout(false);
-            this.pnlOpen.PerformLayout();
-            this.pnlTasks.ResumeLayout(false);
-            this.pnlTasks.PerformLayout();
-            this.ResumeLayout(false);
-            this.PerformLayout();
+            // 
+            AutoScaleMode = AutoScaleMode.None;
+            BackColor = Color.FromArgb(245, 246, 248);
+            ClientSize = new Size(900, 550);
+            Controls.Add(lblWelcome);
+            Controls.Add(btnLogout);
+            Controls.Add(pnlOpen);
+            Controls.Add(pnlTasks);
+            Font = new Font("Segoe UI", 10F);
+            FormBorderStyle = FormBorderStyle.FixedSingle;
+            MaximizeBox = false;
+            Name = "FrmVolunteer";
+            StartPosition = FormStartPosition.CenterScreen;
+            Text = "SafeZone - Volunteer";
+            pnlOpen.ResumeLayout(false);
+            pnlOpen.PerformLayout();
+            pnlTasks.ResumeLayout(false);
+            pnlTasks.PerformLayout();
+            ResumeLayout(false);
+            PerformLayout();
         }
 
         #endregion
@@ -179,5 +202,7 @@
         private System.Windows.Forms.Panel pnlTasks;
         private System.Windows.Forms.Label lblTasksTitle;
         private System.Windows.Forms.ListBox lstMyTasks;
+
+        private System.Windows.Forms.Button btnComplete;
     }
 }
