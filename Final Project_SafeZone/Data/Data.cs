@@ -16,10 +16,10 @@ namespace Final_Project_SafeZone
 
         public static void Init()
         {
-            AddUser(new Citizen("ibad", "1234", "Ibad"));
+            AddUser(new Citizen("ayse", "1234", "Ayse"));
             AddUser(new Citizen("mehmet", "1234", "Mehmet"));
             AddUser(new Volunteer("ali", "1234", "Ali"));
-            AddUser(new Volunteer("ibad", "1122", "Ibadullah Hasan"));
+            AddUser(new Volunteer("Zeynep", "1234", "Zeynep"));
             AddUser(new Coordinator("admin", "admin", "Coordinator"));
 
             // A few sample requests so the queue is not empty during demos
