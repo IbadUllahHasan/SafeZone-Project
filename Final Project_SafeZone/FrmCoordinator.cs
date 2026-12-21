@@ -67,9 +67,9 @@ namespace Final_Project_SafeZone
             }
 
             HelpRequest r = (HelpRequest)lstQueue.SelectedItem;
-            if (r.Status != "Assigned")
+            if (r.Status != "Completed")
             {
-                lblMessage.Text = "Assign the request before resolving it.";
+                lblMessage.Text = "The volunteer has not marked this task completed yet.";
                 return;
             }
 

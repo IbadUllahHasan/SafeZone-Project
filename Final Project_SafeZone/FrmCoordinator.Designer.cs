@@ -13,210 +13,216 @@
         base.Dispose(disposing);
     }
 
-    #region Windows Form Designer generated code
+        #region Windows Form Designer generated code
 
-    private void InitializeComponent()
-    {
-        this.lblWelcome = new System.Windows.Forms.Label();
-        this.btnReport = new System.Windows.Forms.Button();
-        this.btnLogout = new System.Windows.Forms.Button();
-        this.pnlQueue = new System.Windows.Forms.Panel();
-        this.lblQueueTitle = new System.Windows.Forms.Label();
-        this.lstQueue = new System.Windows.Forms.ListBox();
-        this.pnlActions = new System.Windows.Forms.Panel();
-        this.lblActionsTitle = new System.Windows.Forms.Label();
-        this.lblVolunteer = new System.Windows.Forms.Label();
-        this.cmbVolunteer = new System.Windows.Forms.ComboBox();
-        this.btnAssign = new System.Windows.Forms.Button();
-        this.btnResolve = new System.Windows.Forms.Button();
-        this.lblMessage = new System.Windows.Forms.Label();
-        this.pnlQueue.SuspendLayout();
-        this.pnlActions.SuspendLayout();
-        this.SuspendLayout();
-        //
-        // lblWelcome
-        //
-        this.lblWelcome.AutoSize = true;
-        this.lblWelcome.Font = new System.Drawing.Font("Segoe UI", 16F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point);
-        this.lblWelcome.ForeColor = System.Drawing.Color.FromArgb(31, 41, 55);
-        this.lblWelcome.Location = new System.Drawing.Point(28, 22);
-        this.lblWelcome.Name = "lblWelcome";
-        this.lblWelcome.Text = "Welcome";
-        //
-        // btnReport
-        //
-        this.btnReport.BackColor = System.Drawing.Color.White;
-        this.btnReport.Cursor = System.Windows.Forms.Cursors.Hand;
-        this.btnReport.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(229, 231, 235);
-        this.btnReport.FlatAppearance.BorderSize = 1;
-        this.btnReport.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-        this.btnReport.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
-        this.btnReport.ForeColor = System.Drawing.Color.FromArgb(31, 41, 55);
-        this.btnReport.Location = new System.Drawing.Point(660, 24);
-        this.btnReport.Name = "btnReport";
-        this.btnReport.Size = new System.Drawing.Size(100, 34);
-        this.btnReport.TabIndex = 0;
-        this.btnReport.Text = "Report";
-        this.btnReport.UseVisualStyleBackColor = false;
-        //
-        // btnLogout
-        //
-        this.btnLogout.BackColor = System.Drawing.Color.White;
-        this.btnLogout.Cursor = System.Windows.Forms.Cursors.Hand;
-        this.btnLogout.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(229, 231, 235);
-        this.btnLogout.FlatAppearance.BorderSize = 1;
-        this.btnLogout.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-        this.btnLogout.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
-        this.btnLogout.ForeColor = System.Drawing.Color.FromArgb(31, 41, 55);
-        this.btnLogout.Location = new System.Drawing.Point(770, 24);
-        this.btnLogout.Name = "btnLogout";
-        this.btnLogout.Size = new System.Drawing.Size(100, 34);
-        this.btnLogout.TabIndex = 1;
-        this.btnLogout.Text = "Log out";
-        this.btnLogout.UseVisualStyleBackColor = false;
-        //
-        // pnlQueue
-        //
-        this.pnlQueue.BackColor = System.Drawing.Color.White;
-        this.pnlQueue.Controls.Add(this.lblQueueTitle);
-        this.pnlQueue.Controls.Add(this.lstQueue);
-        this.pnlQueue.Location = new System.Drawing.Point(30, 80);
-        this.pnlQueue.Name = "pnlQueue";
-        this.pnlQueue.Size = new System.Drawing.Size(560, 440);
-        //
-        // lblQueueTitle
-        //
-        this.lblQueueTitle.AutoSize = true;
-        this.lblQueueTitle.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point);
-        this.lblQueueTitle.ForeColor = System.Drawing.Color.FromArgb(31, 41, 55);
-        this.lblQueueTitle.Location = new System.Drawing.Point(24, 22);
-        this.lblQueueTitle.Name = "lblQueueTitle";
-        this.lblQueueTitle.Text = "Priority queue";
-        //
-        // lstQueue
-        //
-        this.lstQueue.BackColor = System.Drawing.Color.FromArgb(249, 250, 251);
-        this.lstQueue.BorderStyle = System.Windows.Forms.BorderStyle.None;
-        this.lstQueue.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
-        this.lstQueue.ForeColor = System.Drawing.Color.FromArgb(31, 41, 55);
-        this.lstQueue.FormattingEnabled = true;
-        this.lstQueue.ItemHeight = 17;
-        this.lstQueue.Location = new System.Drawing.Point(24, 64);
-        this.lstQueue.Name = "lstQueue";
-        this.lstQueue.Size = new System.Drawing.Size(512, 340);
-        this.lstQueue.TabIndex = 2;
-        //
-        // pnlActions
-        //
-        this.pnlActions.BackColor = System.Drawing.Color.White;
-        this.pnlActions.Controls.Add(this.lblActionsTitle);
-        this.pnlActions.Controls.Add(this.lblVolunteer);
-        this.pnlActions.Controls.Add(this.cmbVolunteer);
-        this.pnlActions.Controls.Add(this.btnAssign);
-        this.pnlActions.Controls.Add(this.btnResolve);
-        this.pnlActions.Controls.Add(this.lblMessage);
-        this.pnlActions.Location = new System.Drawing.Point(610, 80);
-        this.pnlActions.Name = "pnlActions";
-        this.pnlActions.Size = new System.Drawing.Size(260, 440);
-        //
-        // lblActionsTitle
-        //
-        this.lblActionsTitle.AutoSize = true;
-        this.lblActionsTitle.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point);
-        this.lblActionsTitle.ForeColor = System.Drawing.Color.FromArgb(31, 41, 55);
-        this.lblActionsTitle.Location = new System.Drawing.Point(20, 22);
-        this.lblActionsTitle.Name = "lblActionsTitle";
-        this.lblActionsTitle.Text = "Actions";
-        //
-        // lblVolunteer
-        //
-        this.lblVolunteer.AutoSize = true;
-        this.lblVolunteer.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
-        this.lblVolunteer.ForeColor = System.Drawing.Color.FromArgb(107, 114, 128);
-        this.lblVolunteer.Location = new System.Drawing.Point(20, 68);
-        this.lblVolunteer.Name = "lblVolunteer";
-        this.lblVolunteer.Text = "Assign to volunteer";
-        //
-        // cmbVolunteer
-        //
-        this.cmbVolunteer.BackColor = System.Drawing.Color.FromArgb(249, 250, 251);
-        this.cmbVolunteer.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
-        this.cmbVolunteer.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-        this.cmbVolunteer.Font = new System.Drawing.Font("Segoe UI", 10.5F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
-        this.cmbVolunteer.ForeColor = System.Drawing.Color.FromArgb(31, 41, 55);
-        this.cmbVolunteer.FormattingEnabled = true;
-        this.cmbVolunteer.Location = new System.Drawing.Point(20, 90);
-        this.cmbVolunteer.Name = "cmbVolunteer";
-        this.cmbVolunteer.Size = new System.Drawing.Size(220, 28);
-        this.cmbVolunteer.TabIndex = 3;
-        //
-        // btnAssign
-        //
-        this.btnAssign.BackColor = System.Drawing.Color.FromArgb(214, 69, 65);
-        this.btnAssign.Cursor = System.Windows.Forms.Cursors.Hand;
-        this.btnAssign.FlatAppearance.BorderSize = 0;
-        this.btnAssign.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-        this.btnAssign.Font = new System.Drawing.Font("Segoe UI Semibold", 10.5F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point);
-        this.btnAssign.ForeColor = System.Drawing.Color.White;
-        this.btnAssign.Location = new System.Drawing.Point(20, 140);
-        this.btnAssign.Name = "btnAssign";
-        this.btnAssign.Size = new System.Drawing.Size(220, 42);
-        this.btnAssign.TabIndex = 4;
-        this.btnAssign.Text = "Assign";
-        this.btnAssign.UseVisualStyleBackColor = false;
-        //
-        // btnResolve
-        //
-        this.btnResolve.BackColor = System.Drawing.Color.White;
-        this.btnResolve.Cursor = System.Windows.Forms.Cursors.Hand;
-        this.btnResolve.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(229, 231, 235);
-        this.btnResolve.FlatAppearance.BorderSize = 1;
-        this.btnResolve.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-        this.btnResolve.Font = new System.Drawing.Font("Segoe UI Semibold", 10.5F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point);
-        this.btnResolve.ForeColor = System.Drawing.Color.FromArgb(31, 41, 55);
-        this.btnResolve.Location = new System.Drawing.Point(20, 194);
-        this.btnResolve.Name = "btnResolve";
-        this.btnResolve.Size = new System.Drawing.Size(220, 42);
-        this.btnResolve.TabIndex = 5;
-        this.btnResolve.Text = "Mark resolved";
-        this.btnResolve.UseVisualStyleBackColor = false;
-        //
-        // lblMessage
-        //
-        this.lblMessage.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
-        this.lblMessage.ForeColor = System.Drawing.Color.FromArgb(214, 69, 65);
-        this.lblMessage.Location = new System.Drawing.Point(20, 254);
-        this.lblMessage.Name = "lblMessage";
-        this.lblMessage.Size = new System.Drawing.Size(220, 60);
-        this.lblMessage.Text = "";
-        //
-        // FrmCoordinator
-        //
-        this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.None;
-        this.BackColor = System.Drawing.Color.FromArgb(245, 246, 248);
-        this.ClientSize = new System.Drawing.Size(900, 550);
-        this.Controls.Add(this.lblWelcome);
-        this.Controls.Add(this.btnReport);
-        this.Controls.Add(this.btnLogout);
-        this.Controls.Add(this.pnlQueue);
-        this.Controls.Add(this.pnlActions);
-        this.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
-        this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
-        this.MaximizeBox = false;
-        this.Name = "FrmCoordinator";
-        this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
-        this.Text = "SafeZone - Coordinator";
-        this.pnlQueue.ResumeLayout(false);
-        this.pnlQueue.PerformLayout();
-        this.pnlActions.ResumeLayout(false);
-        this.pnlActions.PerformLayout();
-        this.ResumeLayout(false);
-        this.PerformLayout();
-    }
+        private void InitializeComponent()
+        {
+            lblWelcome = new Label();
+            btnReport = new Button();
+            btnLogout = new Button();
+            pnlQueue = new Panel();
+            lblQueueTitle = new Label();
+            lstQueue = new ListBox();
+            pnlActions = new Panel();
+            lblActionsTitle = new Label();
+            lblVolunteer = new Label();
+            cmbVolunteer = new ComboBox();
+            btnAssign = new Button();
+            btnResolve = new Button();
+            lblMessage = new Label();
+            pnlQueue.SuspendLayout();
+            pnlActions.SuspendLayout();
+            SuspendLayout();
+            // 
+            // lblWelcome
+            // 
+            lblWelcome.AutoSize = true;
+            lblWelcome.Font = new Font("Segoe UI", 16F, FontStyle.Bold);
+            lblWelcome.ForeColor = Color.FromArgb(31, 41, 55);
+            lblWelcome.Location = new Point(28, 22);
+            lblWelcome.Name = "lblWelcome";
+            lblWelcome.Size = new Size(108, 30);
+            lblWelcome.TabIndex = 0;
+            lblWelcome.Text = "Welcome";
+            // 
+            // btnReport
+            // 
+            btnReport.BackColor = Color.White;
+            btnReport.Cursor = Cursors.Hand;
+            btnReport.FlatAppearance.BorderColor = Color.FromArgb(229, 231, 235);
+            btnReport.FlatStyle = FlatStyle.Flat;
+            btnReport.Font = new Font("Segoe UI", 9.5F);
+            btnReport.ForeColor = Color.FromArgb(31, 41, 55);
+            btnReport.Location = new Point(660, 24);
+            btnReport.Name = "btnReport";
+            btnReport.Size = new Size(100, 34);
+            btnReport.TabIndex = 0;
+            btnReport.Text = "Report";
+            btnReport.UseVisualStyleBackColor = false;
+            // 
+            // btnLogout
+            // 
+            btnLogout.BackColor = Color.White;
+            btnLogout.Cursor = Cursors.Hand;
+            btnLogout.FlatAppearance.BorderColor = Color.FromArgb(229, 231, 235);
+            btnLogout.FlatStyle = FlatStyle.Flat;
+            btnLogout.Font = new Font("Segoe UI", 9.5F);
+            btnLogout.ForeColor = Color.FromArgb(31, 41, 55);
+            btnLogout.Location = new Point(770, 24);
+            btnLogout.Name = "btnLogout";
+            btnLogout.Size = new Size(100, 34);
+            btnLogout.TabIndex = 1;
+            btnLogout.Text = "Log out";
+            btnLogout.UseVisualStyleBackColor = false;
+            // 
+            // pnlQueue
+            // 
+            pnlQueue.BackColor = Color.White;
+            pnlQueue.Controls.Add(lblQueueTitle);
+            pnlQueue.Controls.Add(lstQueue);
+            pnlQueue.Location = new Point(30, 80);
+            pnlQueue.Name = "pnlQueue";
+            pnlQueue.Size = new Size(560, 440);
+            pnlQueue.TabIndex = 2;
+            // 
+            // lblQueueTitle
+            // 
+            lblQueueTitle.AutoSize = true;
+            lblQueueTitle.Font = new Font("Segoe UI", 12F, FontStyle.Bold);
+            lblQueueTitle.ForeColor = Color.FromArgb(31, 41, 55);
+            lblQueueTitle.Location = new Point(24, 22);
+            lblQueueTitle.Name = "lblQueueTitle";
+            lblQueueTitle.Size = new Size(119, 21);
+            lblQueueTitle.TabIndex = 0;
+            lblQueueTitle.Text = "Priority queue";
+            // 
+            // lstQueue
+            // 
+            lstQueue.BackColor = Color.FromArgb(249, 250, 251);
+            lstQueue.BorderStyle = BorderStyle.None;
+            lstQueue.Font = new Font("Segoe UI", 10F);
+            lstQueue.ForeColor = Color.FromArgb(31, 41, 55);
+            lstQueue.FormattingEnabled = true;
+            lstQueue.Location = new Point(24, 64);
+            lstQueue.Name = "lstQueue";
+            lstQueue.Size = new Size(512, 340);
+            lstQueue.TabIndex = 2;
+            // 
+            // pnlActions
+            // 
+            pnlActions.BackColor = Color.White;
+            pnlActions.Controls.Add(lblActionsTitle);
+            pnlActions.Controls.Add(lblVolunteer);
+            pnlActions.Controls.Add(cmbVolunteer);
+            pnlActions.Controls.Add(btnAssign);
+            pnlActions.Controls.Add(btnResolve);
+            pnlActions.Controls.Add(lblMessage);
+            pnlActions.Location = new Point(610, 80);
+            pnlActions.Name = "pnlActions";
+            pnlActions.Size = new Size(260, 440);
+            pnlActions.TabIndex = 3;
+            // 
+            // lblActionsTitle
+            // 
+            lblActionsTitle.AutoSize = true;
+            lblActionsTitle.Font = new Font("Segoe UI", 12F, FontStyle.Bold);
+            lblActionsTitle.ForeColor = Color.FromArgb(31, 41, 55);
+            lblActionsTitle.Location = new Point(20, 22);
+            lblActionsTitle.Name = "lblActionsTitle";
+            lblActionsTitle.Size = new Size(67, 21);
+            lblActionsTitle.TabIndex = 0;
+            lblActionsTitle.Text = "Actions";
+            // 
+            // lblVolunteer
+            // 
+            lblVolunteer.AutoSize = true;
+            lblVolunteer.Font = new Font("Segoe UI", 9F);
+            lblVolunteer.ForeColor = Color.FromArgb(107, 114, 128);
+            lblVolunteer.Location = new Point(20, 68);
+            lblVolunteer.Name = "lblVolunteer";
+            lblVolunteer.Size = new Size(109, 15);
+            lblVolunteer.TabIndex = 1;
+            lblVolunteer.Text = "Assign to volunteer";
+            // 
+            // cmbVolunteer
+            // 
+            cmbVolunteer.BackColor = Color.FromArgb(249, 250, 251);
+            cmbVolunteer.DropDownStyle = ComboBoxStyle.DropDownList;
+            cmbVolunteer.FlatStyle = FlatStyle.Flat;
+            cmbVolunteer.Font = new Font("Segoe UI", 10.5F);
+            cmbVolunteer.ForeColor = Color.FromArgb(31, 41, 55);
+            cmbVolunteer.FormattingEnabled = true;
+            cmbVolunteer.Location = new Point(20, 90);
+            cmbVolunteer.Name = "cmbVolunteer";
+            cmbVolunteer.Size = new Size(220, 27);
+            cmbVolunteer.TabIndex = 3;
+            // 
+            // btnAssign
+            // 
+            btnAssign.BackColor = Color.FromArgb(214, 69, 65);
+            btnAssign.Cursor = Cursors.Hand;
+            btnAssign.FlatAppearance.BorderSize = 0;
+            btnAssign.FlatStyle = FlatStyle.Flat;
+            btnAssign.Font = new Font("Segoe UI Semibold", 10.5F, FontStyle.Bold);
+            btnAssign.ForeColor = Color.White;
+            btnAssign.Location = new Point(20, 140);
+            btnAssign.Name = "btnAssign";
+            btnAssign.Size = new Size(220, 42);
+            btnAssign.TabIndex = 4;
+            btnAssign.Text = "Assign";
+            btnAssign.UseVisualStyleBackColor = false;
+            // 
+            // btnResolve
+            // 
+            btnResolve.BackColor = Color.White;
+            btnResolve.Cursor = Cursors.Hand;
+            btnResolve.FlatAppearance.BorderColor = Color.FromArgb(229, 231, 235);
+            btnResolve.FlatStyle = FlatStyle.Flat;
+            btnResolve.Font = new Font("Segoe UI Semibold", 10.5F, FontStyle.Bold);
+            btnResolve.ForeColor = Color.FromArgb(31, 41, 55);
+            btnResolve.Location = new Point(20, 194);
+            btnResolve.Name = "btnResolve";
+            btnResolve.Size = new Size(220, 42);
+            btnResolve.TabIndex = 5;
+            btnResolve.Text = "Confirm Completion";
+            btnResolve.UseVisualStyleBackColor = false;
+            // 
+            // lblMessage
+            // 
+            lblMessage.Font = new Font("Segoe UI", 9F);
+            lblMessage.ForeColor = Color.FromArgb(214, 69, 65);
+            lblMessage.Location = new Point(20, 254);
+            lblMessage.Name = "lblMessage";
+            lblMessage.Size = new Size(220, 60);
+            lblMessage.TabIndex = 6;
+            // 
+            // FrmCoordinator
+            // 
+            AutoScaleMode = AutoScaleMode.None;
+            BackColor = Color.FromArgb(245, 246, 248);
+            ClientSize = new Size(900, 550);
+            Controls.Add(lblWelcome);
+            Controls.Add(btnReport);
+            Controls.Add(btnLogout);
+            Controls.Add(pnlQueue);
+            Controls.Add(pnlActions);
+            Font = new Font("Segoe UI", 10F);
+            FormBorderStyle = FormBorderStyle.FixedSingle;
+            MaximizeBox = false;
+            Name = "FrmCoordinator";
+            StartPosition = FormStartPosition.CenterScreen;
+            Text = "SafeZone - Coordinator";
+            pnlQueue.ResumeLayout(false);
+            pnlQueue.PerformLayout();
+            pnlActions.ResumeLayout(false);
+            pnlActions.PerformLayout();
+            ResumeLayout(false);
+            PerformLayout();
+        }
 
-    #endregion
+        #endregion
 
-    private System.Windows.Forms.Label lblWelcome;
+        private System.Windows.Forms.Label lblWelcome;
     private System.Windows.Forms.Button btnReport;
     private System.Windows.Forms.Button btnLogout;
     private System.Windows.Forms.Panel pnlQueue;
